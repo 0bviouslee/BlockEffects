@@ -55,10 +55,10 @@ messages:
     # The message showing all available commands.
     help: |- 
         %prefix%<dark_gray><b>|</b> <#00b2ff>/be reload: <#b3e8ff>Reloads plugin files
-        <dark_gray><b>|</b> <#00b2ff>/be create <name> <effect>: <#b3e8ff>Creates a new effect
-        <dark_gray><b>|</b> <#00b2ff>/be remove <name>: <#b3e8ff>Removes an active effect
-        <dark_gray><b>|</b> <#00b2ff>/be flag <name> <flag> <value>: <#b3e8ff>Edits effects visually
-        <dark_gray><b>|</b> <#00b2ff>/be info <name>: <#b3e8ff>View information on an effect<br>
+        <dark_gray><b>|</b> <#00b2ff>/be create <effect_name> <particle>: <#b3e8ff>Creates a new effect
+        <dark_gray><b>|</b> <#00b2ff>/be remove <effect>: <#b3e8ff>Removes an active effect
+        <dark_gray><b>|</b> <#00b2ff>/be flag <effect> <flag> <value>: <#b3e8ff>Edits effects visually
+        <dark_gray><b>|</b> <#00b2ff>/be info <effect>: <#b3e8ff>View information on an effect<br>
     # The error message showing that the user doesn't have permission to use the command.
     no_permission: '%prefix%<#b3e8ff>You don''t have access to this command.<br>'
     # The error message showing that there a display name is missing in the command's arguments.
@@ -77,5 +77,3 @@ messages:
     unknown_effect: '%prefix%<#b3e8ff>The effect <#00b2ff>%0% <#b3e8ff>couldn''t be found.<br>'
     # The error message showing that the specified flag is unknown in the command's arguments.
     unknown_flag: '%prefix%<#b3e8ff>The flag <#00b2ff>%0% <#b3e8ff>couldn''t be found.<br>'
-    # The error message showing that the specified value is invalid in the command's arguments.
-    invalid_value: '%prefix%<#b3e8ff>The value <#00b2ff>%0% <#b3e8ff>is invalid for the flag <#00b2ff>%1%<#b3e8ff>.'

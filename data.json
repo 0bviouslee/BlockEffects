@@ -31,7 +31,7 @@
     "permissions": "",
     "name": "BlockEffects",
     "description": "Make your blocks stand out!",
-    "version": "5.0",
+    "version": "5.0.1",
     "soft-depend": "",
     "authors": "Obviouslee",
     "dependencies": "PlaceholderAPI",

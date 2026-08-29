@@ -32,9 +32,9 @@ public class PluginMain extends JavaPlugin implements Listener {
 			PluginMain.globalVariables.put("databaseData",
 					org.bukkit.configuration.file.YamlConfiguration.loadConfiguration(PluginMain
 							.resolve_object(PluginMain.globalVariables.get("databaseFile"), java.io.File.class)));
-			Object $TEMP_XOsmCNyerOy5rRhH = $be38e0c90f5bd77541fb43f60b0a67d9;
+			Object $TEMP_D2paAiw3Q7mxNQHT = $be38e0c90f5bd77541fb43f60b0a67d9;
 			new org.bukkit.scheduler.BukkitRunnable() {
-				Object $FINAL_vrzEAyxLWQbGeSh8 = $TEMP_XOsmCNyerOy5rRhH;
+				Object $FINAL_U5vCusd9Ep2ckjki = $TEMP_D2paAiw3Q7mxNQHT;
 
 				public void run() {
 					try {
@@ -124,7 +124,7 @@ public class PluginMain extends JavaPlugin implements Listener {
 																	java.util.List.class)),
 													true);
 								} else {
-									$FINAL_vrzEAyxLWQbGeSh8 = $FINAL_loopValue1;
+									$FINAL_U5vCusd9Ep2ckjki = $FINAL_loopValue1;
 									for (Object $FINAL_loopValue2 : PluginMain.resolve_object(
 											org.bukkit.Bukkit.getOnlinePlayers(), java.lang.Iterable.class)) {
 										if (PluginMain.checkEquals(
@@ -135,7 +135,7 @@ public class PluginMain extends JavaPlugin implements Listener {
 																.resolve_object(PluginMain.resolve_object(
 																		PluginMain.globalVariables.get("databaseData"),
 																		org.bukkit.configuration.file.YamlConfiguration.class)
-																		.get((String.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																		.get((String.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																				+ ".condition")),
 																		java.util.List.class)
 																.get(0))),
@@ -146,7 +146,7 @@ public class PluginMain extends JavaPlugin implements Listener {
 																.resolve_object(PluginMain.resolve_object(
 																		PluginMain.globalVariables.get("databaseData"),
 																		org.bukkit.configuration.file.YamlConfiguration.class)
-																		.get((String.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																		.get((String.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																				+ ".condition")),
 																		java.util.List.class)
 																.get(1))))) {
@@ -155,14 +155,14 @@ public class PluginMain extends JavaPlugin implements Listener {
 															.resolve_object(
 																	PluginMain.globalVariables.get("databaseData"),
 																	org.bukkit.configuration.file.YamlConfiguration.class)
-															.get((String.valueOf($FINAL_vrzEAyxLWQbGeSh8) + ".type")))),
+															.get((String.valueOf($FINAL_U5vCusd9Ep2ckjki) + ".type")))),
 															java.lang.Double.parseDouble(String.valueOf(
 																	PluginMain.resolve_object(PluginMain.resolve_object(
 																			PluginMain.globalVariables
 																					.get("databaseData"),
 																			org.bukkit.configuration.file.YamlConfiguration.class)
 																			.get((String
-																					.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																					.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																					+ ".location")),
 																			java.util.List.class).get(0))),
 															java.lang.Double.parseDouble(String.valueOf(
@@ -171,7 +171,7 @@ public class PluginMain extends JavaPlugin implements Listener {
 																					.get("databaseData"),
 																			org.bukkit.configuration.file.YamlConfiguration.class)
 																			.get((String
-																					.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																					.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																					+ ".location")),
 																			java.util.List.class).get(1))),
 															java.lang.Double.parseDouble(String.valueOf(
@@ -180,7 +180,7 @@ public class PluginMain extends JavaPlugin implements Listener {
 																					.get("databaseData"),
 																			org.bukkit.configuration.file.YamlConfiguration.class)
 																			.get((String
-																					.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																					.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																					+ ".location")),
 																			java.util.List.class).get(2))),
 															java.lang.Integer.parseInt(String.valueOf(PluginMain
@@ -188,7 +188,7 @@ public class PluginMain extends JavaPlugin implements Listener {
 																			PluginMain.globalVariables.get(
 																					"databaseData"),
 																			org.bukkit.configuration.file.YamlConfiguration.class)
-																	.get((String.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																	.get((String.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																			+ ".amount")))),
 															java.lang.Double.parseDouble(String.valueOf(PluginMain
 																	.resolve_object(PluginMain.resolve_object(
@@ -196,7 +196,7 @@ public class PluginMain extends JavaPlugin implements Listener {
 																					.get("databaseData"),
 																			org.bukkit.configuration.file.YamlConfiguration.class)
 																			.get((String
-																					.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																					.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																					+ ".offset")),
 																			java.util.List.class)
 																	.get(0))),
@@ -206,7 +206,7 @@ public class PluginMain extends JavaPlugin implements Listener {
 																					.get("databaseData"),
 																			org.bukkit.configuration.file.YamlConfiguration.class)
 																			.get((String
-																					.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																					.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																					+ ".offset")),
 																			java.util.List.class)
 																	.get(1))),
@@ -216,7 +216,7 @@ public class PluginMain extends JavaPlugin implements Listener {
 																					.get("databaseData"),
 																			org.bukkit.configuration.file.YamlConfiguration.class)
 																			.get((String
-																					.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																					.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																					+ ".offset")),
 																			java.util.List.class)
 																	.get(2))),
@@ -225,12 +225,12 @@ public class PluginMain extends JavaPlugin implements Listener {
 																			PluginMain.globalVariables.get(
 																					"databaseData"),
 																			org.bukkit.configuration.file.YamlConfiguration.class)
-																	.get((String.valueOf($FINAL_vrzEAyxLWQbGeSh8)
+																	.get((String.valueOf($FINAL_U5vCusd9Ep2ckjki)
 																			+ ".speed")))),
 															PluginMain.function("getParticleData",
 																	PluginMain.resolve_object(
 																			new ArrayList(Arrays
-																					.asList($FINAL_vrzEAyxLWQbGeSh8)),
+																					.asList($FINAL_U5vCusd9Ep2ckjki)),
 																			java.util.List.class)),
 															true);
 										}
@@ -258,7 +258,6 @@ public class PluginMain extends JavaPlugin implements Listener {
 			try {
 				Object $b726a8c9f2037c8d9434f988ac84752e = null;
 				Object $850bd423e857c5b68ae4e05925774d0e = null;
-				Object $01f78d57244de193f3ac7900c43bd3b3 = null;
 				Object $e9f4753b240e3d7cf6f623bba9e530ec = null;
 				Object $e8e9447b9549849d754aa8f2d85cf4cc = null;
 				Object $c2bf9c437d0cabf5d3713b8464945d64 = null;
@@ -466,79 +465,48 @@ public class PluginMain extends JavaPlugin implements Listener {
 														(commandArgs.length > 1 ? commandArgs[1] : null))
 												.getKeys(false), java.util.List.class)
 										.contains((commandArgs.length > 2 ? commandArgs[2] : null))) {
-									if ((((double) PluginMain
+									if ((commandArgs.length > 3 ? commandArgs[3] : null)
+											.contains(PluginMain.resolve_object(";", java.lang.CharSequence.class))) {
+										$e9f4753b240e3d7cf6f623bba9e530ec = (commandArgs.length > 3
+												? commandArgs[3]
+												: null).split(";");
+									} else {
+										$e9f4753b240e3d7cf6f623bba9e530ec = (commandArgs.length > 3
+												? commandArgs[3]
+												: null);
+									}
+									PluginMain
 											.resolve_object(PluginMain.globalVariables.get("databaseData"),
 													org.bukkit.configuration.file.YamlConfiguration.class)
-											.getStringList(((commandArgs.length > 1 ? commandArgs[1] : null) + "."
-													+ (commandArgs.length > 2 ? commandArgs[2] : null)))
-											.size()) > ((double) 0))) {
-										$01f78d57244de193f3ac7900c43bd3b3 = (((double) PluginMain
-												.resolve_object(PluginMain.globalVariables.get("databaseData"),
-														org.bukkit.configuration.file.YamlConfiguration.class)
-												.getStringList(((commandArgs.length > 1 ? commandArgs[1] : null) + "."
-														+ (commandArgs.length > 2 ? commandArgs[2] : null)))
-												.size()) == ((double) PluginMain.resolve_object(
-														(commandArgs.length > 3 ? commandArgs[3] : null).split(";"),
-														java.util.List.class).size()));
-									} else {
-										$01f78d57244de193f3ac7900c43bd3b3 = PluginMain.checkEquals(
-												(commandArgs.length > 3 ? commandArgs[3] : null).contains(
-														PluginMain.resolve_object(";", java.lang.CharSequence.class)),
-												false);
+											.set(((commandArgs.length > 1 ? commandArgs[1] : null) + "."
+													+ (commandArgs.length > 2 ? commandArgs[2] : null)),
+													$e9f4753b240e3d7cf6f623bba9e530ec);
+									if (PluginMain.checkEquals((commandArgs.length > 2 ? commandArgs[2] : null),
+											"type")) {
+										PluginMain.procedure("assignParticleData",
+												PluginMain.resolve_object(new ArrayList(Arrays.asList(
+														(commandArgs.length > 1 ? commandArgs[1] : null),
+														org.bukkit.Particle.valueOf(String.valueOf(PluginMain
+																.resolve_object(
+																		PluginMain.globalVariables.get("databaseData"),
+																		org.bukkit.configuration.file.YamlConfiguration.class)
+																.get(((commandArgs.length > 1 ? commandArgs[1] : null)
+																		+ ".type")))))),
+														java.util.List.class));
 									}
-									if (PluginMain.resolve_boolean($01f78d57244de193f3ac7900c43bd3b3)) {
-										if ((commandArgs.length > 3 ? commandArgs[3] : null).contains(
-												PluginMain.resolve_object(";", java.lang.CharSequence.class))) {
-											$e9f4753b240e3d7cf6f623bba9e530ec = (commandArgs.length > 3
-													? commandArgs[3]
-													: null).split(";");
-										} else {
-											$e9f4753b240e3d7cf6f623bba9e530ec = (commandArgs.length > 3
-													? commandArgs[3]
-													: null);
-										}
-										PluginMain
-												.resolve_object(PluginMain.globalVariables.get("databaseData"),
-														org.bukkit.configuration.file.YamlConfiguration.class)
-												.set(((commandArgs.length > 1 ? commandArgs[1] : null) + "."
-														+ (commandArgs.length > 2 ? commandArgs[2] : null)),
-														$e9f4753b240e3d7cf6f623bba9e530ec);
-										if (PluginMain.checkEquals((commandArgs.length > 2 ? commandArgs[2] : null),
-												"type")) {
-											PluginMain.procedure("assignParticleData", PluginMain.resolve_object(
-													new ArrayList(Arrays.asList(
-															(commandArgs.length > 1 ? commandArgs[1] : null),
-															org.bukkit.Particle.valueOf(String.valueOf(PluginMain
-																	.resolve_object(
-																			PluginMain.globalVariables
-																					.get("databaseData"),
-																			org.bukkit.configuration.file.YamlConfiguration.class)
-																	.get(((commandArgs.length > 1
-																			? commandArgs[1]
-																			: null) + ".type")))))),
+									PluginMain
+											.resolve_object(PluginMain.globalVariables.get("databaseData"),
+													org.bukkit.configuration.file.YamlConfiguration.class)
+											.save(PluginMain.resolve_object(
+													PluginMain.globalVariables.get("databaseFile"),
+													java.io.File.class));
+									PluginMain.procedure("sendMessage",
+											PluginMain.resolve_object(
+													new ArrayList(Arrays.asList(commandSender, "flag",
+															(commandArgs.length > 2 ? commandArgs[2] : null),
+															(commandArgs.length > 3 ? commandArgs[3] : null),
+															(commandArgs.length > 1 ? commandArgs[1] : null))),
 													java.util.List.class));
-										}
-										PluginMain
-												.resolve_object(PluginMain.globalVariables.get("databaseData"),
-														org.bukkit.configuration.file.YamlConfiguration.class)
-												.save(PluginMain.resolve_object(
-														PluginMain.globalVariables.get("databaseFile"),
-														java.io.File.class));
-										PluginMain.procedure("sendMessage",
-												PluginMain.resolve_object(
-														new ArrayList(Arrays.asList(commandSender, "flag",
-																(commandArgs.length > 2 ? commandArgs[2] : null),
-																(commandArgs.length > 3 ? commandArgs[3] : null),
-																(commandArgs.length > 1 ? commandArgs[1] : null))),
-														java.util.List.class));
-									} else {
-										PluginMain.procedure("sendMessage",
-												PluginMain.resolve_object(
-														new ArrayList(Arrays.asList(commandSender, "invalid_value",
-																(commandArgs.length > 3 ? commandArgs[3] : null),
-																(commandArgs.length > 2 ? commandArgs[2] : null))),
-														java.util.List.class));
-									}
 								} else {
 									PluginMain.procedure("sendMessage",
 											PluginMain.resolve_object(

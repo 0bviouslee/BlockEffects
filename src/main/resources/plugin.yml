@@ -1,5 +1,5 @@
 name: "BlockEffects"
-version: "5.0"
+version: "5.0.2"
 main: "BlockEffects.PluginMain"
 api-version: "1.20"
 authors: [Obviouslee]
