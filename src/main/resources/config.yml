@@ -5,6 +5,11 @@
 # https://discord.com/invite/vy6GKMwbEE                  #
 ##########################################################
 
+# This option defines how often particles spawn.
+# This number is in Ticks. 20 Ticks = 1 Second.
+# https://wisehosting.com/tools/tick-calculator
+spawn_interval: 20
+
 ##########################################################
 #                        DEFAULTS                        #
 # Defaults are the base settings that particles will use #
